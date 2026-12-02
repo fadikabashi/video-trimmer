@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="LibVLCSharp" Version="3.10.2" />
+    <PackageReference Include="VideoLAN.LibVLC.Windows" Version="3.0.21" />
+    <Compile Include="../Services/VideoPlaybackService.cs" Link="VideoPlaybackService.cs" />
+    <Compile Include="../Services/FFmpegService.cs" Link="FFmpegService.cs" />
+    <Compile Include="../Services/VideoTrimmingService.cs" Link="VideoTrimmingService.cs" />
+    <Compile Include="../Services/SettingsService.cs" Link="SettingsService.cs" />
+    <Compile Include="../Models/VideoInfo.cs" Link="VideoInfo.cs" />
+  </ItemGroup>
+</Project>
